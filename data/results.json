@@ -1,6 +1,143 @@
 {
-  "updatedAt": "2026-12-28T23:19:32.364Z",
+  "updatedAt": "2026-12-29T04:47:09.169Z",
   "today": {
+    "date": "2026-12-29",
+    "draws": [
+      {
+        "name": "La Previa",
+        "numbers": []
+      },
+      {
+        "name": "La Primera",
+        "numbers": []
+      },
+      {
+        "name": "Matutina",
+        "numbers": []
+      },
+      {
+        "name": "Vespertina",
+        "numbers": []
+      },
+      {
+        "name": "Nocturna",
+        "numbers": []
+      }
+    ],
+    "loterias": {
+      "provincia": [
+        {
+          "name": "La Previa",
+          "numbers": []
+        },
+        {
+          "name": "La Primera",
+          "numbers": []
+        },
+        {
+          "name": "Matutina",
+          "numbers": []
+        },
+        {
+          "name": "Vespertina",
+          "numbers": []
+        },
+        {
+          "name": "Nocturna",
+          "numbers": []
+        }
+      ],
+      "cordoba": [
+        {
+          "name": "La Previa",
+          "numbers": []
+        },
+        {
+          "name": "La Primera",
+          "numbers": []
+        },
+        {
+          "name": "Matutina",
+          "numbers": []
+        },
+        {
+          "name": "Vespertina",
+          "numbers": []
+        },
+        {
+          "name": "Nocturna",
+          "numbers": []
+        }
+      ],
+      "santafe": [
+        {
+          "name": "La Previa",
+          "numbers": []
+        },
+        {
+          "name": "La Primera",
+          "numbers": []
+        },
+        {
+          "name": "Matutina",
+          "numbers": []
+        },
+        {
+          "name": "Vespertina",
+          "numbers": []
+        },
+        {
+          "name": "Nocturna",
+          "numbers": []
+        }
+      ],
+      "entrerios": [
+        {
+          "name": "La Previa",
+          "numbers": []
+        },
+        {
+          "name": "La Primera",
+          "numbers": []
+        },
+        {
+          "name": "Matutina",
+          "numbers": []
+        },
+        {
+          "name": "Vespertina",
+          "numbers": []
+        },
+        {
+          "name": "Nocturna",
+          "numbers": []
+        }
+      ],
+      "montevideo": [
+        {
+          "name": "La Previa",
+          "numbers": []
+        },
+        {
+          "name": "La Primera",
+          "numbers": []
+        },
+        {
+          "name": "Matutina",
+          "numbers": []
+        },
+        {
+          "name": "Vespertina",
+          "numbers": []
+        },
+        {
+          "name": "Nocturna",
+          "numbers": []
+        }
+      ]
+    }
+  },
+  "yesterday": {
     "date": "2026-12-28",
     "draws": [
       {
@@ -105,7 +242,28 @@
       },
       {
         "name": "Nocturna",
-        "numbers": []
+        "numbers": [
+          "0883",
+          "7220",
+          "0473",
+          "8860",
+          "6002",
+          "4026",
+          "8723",
+          "5676",
+          "6177",
+          "4684",
+          "6929",
+          "8141",
+          "0612",
+          "8614",
+          "6343",
+          "7160",
+          "5704",
+          "3947",
+          "1263",
+          "7634"
+        ]
       }
     ],
     "loterias": {
@@ -212,7 +370,28 @@
         },
         {
           "name": "Nocturna",
-          "numbers": []
+          "numbers": [
+            "8795",
+            "5919",
+            "7453",
+            "7138",
+            "6966",
+            "3445",
+            "1538",
+            "7356",
+            "5822",
+            "1914",
+            "3466",
+            "0015",
+            "5962",
+            "8227",
+            "3268",
+            "4118",
+            "9359",
+            "6517",
+            "6855",
+            "6004"
+          ]
         }
       ],
       "cordoba": [
@@ -318,7 +497,28 @@
         },
         {
           "name": "Nocturna",
-          "numbers": []
+          "numbers": [
+            "7362",
+            "4657",
+            "7448",
+            "9601",
+            "2337",
+            "6446",
+            "6304",
+            "6019",
+            "6394",
+            "5722",
+            "3340",
+            "1838",
+            "3558",
+            "4325",
+            "5756",
+            "1756",
+            "3030",
+            "2145",
+            "0307",
+            "4484"
+          ]
         }
       ],
       "santafe": [
@@ -424,7 +624,28 @@
         },
         {
           "name": "Nocturna",
-          "numbers": []
+          "numbers": [
+            "6880",
+            "9101",
+            "7264",
+            "0035",
+            "2355",
+            "5966",
+            "9416",
+            "3332",
+            "8467",
+            "5165",
+            "5820",
+            "7841",
+            "4019",
+            "0390",
+            "8003",
+            "3439",
+            "6309",
+            "6420",
+            "2249",
+            "9508"
+          ]
         }
       ],
       "entrerios": [
@@ -530,7 +751,28 @@
         },
         {
           "name": "Nocturna",
-          "numbers": []
+          "numbers": [
+            "9753",
+            "4440",
+            "9668",
+            "5710",
+            "8258",
+            "8735",
+            "2511",
+            "1535",
+            "6374",
+            "1877",
+            "6068",
+            "1843",
+            "4800",
+            "2994",
+            "8686",
+            "8497",
+            "1281",
+            "3235",
+            "3268",
+            "8279"
+          ]
         }
       ],
       "montevideo": [
@@ -573,144 +815,28 @@
         },
         {
           "name": "Nocturna",
-          "numbers": []
-        }
-      ]
-    }
-  },
-  "yesterday": {
-    "date": "2026-12-27",
-    "draws": [
-      {
-        "name": "La Previa",
-        "numbers": []
-      },
-      {
-        "name": "La Primera",
-        "numbers": []
-      },
-      {
-        "name": "Matutina",
-        "numbers": []
-      },
-      {
-        "name": "Vespertina",
-        "numbers": []
-      },
-      {
-        "name": "Nocturna",
-        "numbers": []
-      }
-    ],
-    "loterias": {
-      "provincia": [
-        {
-          "name": "La Previa",
-          "numbers": []
-        },
-        {
-          "name": "La Primera",
-          "numbers": []
-        },
-        {
-          "name": "Matutina",
-          "numbers": []
-        },
-        {
-          "name": "Vespertina",
-          "numbers": []
-        },
-        {
-          "name": "Nocturna",
-          "numbers": []
-        }
-      ],
-      "cordoba": [
-        {
-          "name": "La Previa",
-          "numbers": []
-        },
-        {
-          "name": "La Primera",
-          "numbers": []
-        },
-        {
-          "name": "Matutina",
-          "numbers": []
-        },
-        {
-          "name": "Vespertina",
-          "numbers": []
-        },
-        {
-          "name": "Nocturna",
-          "numbers": []
-        }
-      ],
-      "santafe": [
-        {
-          "name": "La Previa",
-          "numbers": []
-        },
-        {
-          "name": "La Primera",
-          "numbers": []
-        },
-        {
-          "name": "Matutina",
-          "numbers": []
-        },
-        {
-          "name": "Vespertina",
-          "numbers": []
-        },
-        {
-          "name": "Nocturna",
-          "numbers": []
-        }
-      ],
-      "entrerios": [
-        {
-          "name": "La Previa",
-          "numbers": []
-        },
-        {
-          "name": "La Primera",
-          "numbers": []
-        },
-        {
-          "name": "Matutina",
-          "numbers": []
-        },
-        {
-          "name": "Vespertina",
-          "numbers": []
-        },
-        {
-          "name": "Nocturna",
-          "numbers": []
-        }
-      ],
-      "montevideo": [
-        {
-          "name": "La Previa",
-          "numbers": []
-        },
-        {
-          "name": "La Primera",
-          "numbers": []
-        },
-        {
-          "name": "Matutina",
-          "numbers": []
-        },
-        {
-          "name": "Vespertina",
-          "numbers": []
-        },
-        {
-          "name": "Nocturna",
-          "numbers": []
+          "numbers": [
+            "0488",
+            "7852",
+            "0838",
+            "8088",
+            "6515",
+            "4815",
+            "8868",
+            "5673",
+            "6081",
+            "4098",
+            "6745",
+            "8217",
+            "0606",
+            "8925",
+            "6093",
+            "7123",
+            "5096",
+            "3615",
+            "1457",
+            "7266"
+          ]
         }
       ]
     }
